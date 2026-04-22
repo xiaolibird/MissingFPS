@@ -1,0 +1,28 @@
+# MF Meta-Learning EHR Imputation — Dependencies
+# Python 3.10+
+
+# Core
+numpy>=1.26
+pandas>=2.0
+scipy>=1.12
+scikit-learn>=1.4
+joblib>=1.3
+
+# ML methods
+xgboost>=2.0
+torch>=2.0
+# torch-geometric>=2.5  # optional, not imported at runtime (causes SIGSEGV)
+
+# Graph methods
+networkx>=3.0
+# node2vec>=0.4  # optional, needed for GraphSGAN Node2Vec embeddings
+# gensim  # only needed if node2vec used directly (vendored)
+
+# Statistics & visualization
+matplotlib>=3.8
+seaborn>=0.13
+scikit-posthocs>=0.9
+
+# Utilities
+psutil>=5.9
+pyyaml>=6.0

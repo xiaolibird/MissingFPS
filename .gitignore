@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Environments
+.env/
+venv/
+env/
+
+# Tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Testing
+.coverage
+htmlcov/
+*.log
+
+# Results and data (not tracked)
+results/
+data/
+*.pkl
+*.npy
+*.csv
+*.pdf
+*.png
+*.svg
+*.tex
